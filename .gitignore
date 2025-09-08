@@ -1,0 +1,7 @@
+.vscode
+__pycache__
+media
+staticfiles
+farmville.log
+models
+venv
